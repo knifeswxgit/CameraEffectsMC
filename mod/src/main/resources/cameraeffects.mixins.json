@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "swx.cameraeffects.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "ShaderProgramAccessor",
+    "VignetteMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

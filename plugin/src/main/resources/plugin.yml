@@ -1,0 +1,46 @@
+name: CameraEffects
+version: '1.0.0'
+main: swx.cameraeffects.CameraEffectsPlugin
+api-version: '1.21.10'
+description: Server-side plugin for CameraEffects mod
+authors: [knifeswx]
+
+commands:
+  camerashake:
+    description: Apply camera shake effect to players
+    usage: /camerashake <player|all> <intensity> <duration>
+    permission: cameraeffects.shake
+  cameraeffect:
+    description: Apply screen tint effect to players
+    usage: /cameraeffect <player|all> <color> <duration>
+    permission: cameraeffects.tint
+  camerablink:
+    description: Apply blink (blackout) effect to players
+    usage: /camerablink <player|all> <fadeIn> <hold> <fadeOut>
+    permission: cameraeffects.blink
+  cameraborder:
+    description: Apply colored border/vignette effect to players
+    usage: /cameraborder <player|all> <color> <intensity> <duration>
+    permission: cameraeffects.border
+
+permissions:
+  cameraeffects.shake:
+    description: Allows using camerashake command
+    default: op
+  cameraeffects.tint:
+    description: Allows using cameraeffect command
+    default: op
+  cameraeffects.blink:
+    description: Allows using camerablink command
+    default: op
+  cameraeffects.border:
+    description: Allows using cameraborder command
+    default: op
+  cameraeffects.admin:
+    description: All camera effects permissions
+    default: op
+    children:
+      cameraeffects.shake: true
+      cameraeffects.tint: true
+      cameraeffects.blink: true
+      cameraeffects.border: true

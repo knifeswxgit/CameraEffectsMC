@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cameraeffects",
+  "version": "1.0.0",
+  "name": "CameraEffects",
+  "description": "Client-side camera effects mod for Minecraft",
+  "authors": [
+    "knifeswx"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cameraeffects/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "swx.cameraeffects.CameraEffects"
+    ]
+  },
+  "mixins": [
+    "cameraeffects.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

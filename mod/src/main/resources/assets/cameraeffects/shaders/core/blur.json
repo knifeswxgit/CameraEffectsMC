@@ -1,0 +1,14 @@
+{
+  "vertex": "cameraeffects:core/blur",
+  "fragment": "cameraeffects:core/blur",
+  "samplers": [
+    { "name": "Sampler0" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "Resolution", "type": "float", "count": 2, "values": [ 0.001, 0.001 ] },
+    { "name": "Offset", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "BlurRadius", "type": "float", "count": 1, "values": [ 5.0 ] }
+  ]
+}
